@@ -1,2 +1,6 @@
 torch
 numpy
+torchnet 
+networkx
+wget
+unzip
